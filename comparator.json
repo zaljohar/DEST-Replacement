@@ -1,6 +1,11 @@
 {
-  "challenge_module": "DESTUR.ConcreteMahlo",
-  "solution_module": "DESTUR.ConcreteMahlo",
-  "theorem_names": ["DESTUR.Construction.ConcreteMahlo.model_from_mahlo"],
+  "challenge_module": "DESTUR.SemanticAudit",
+  "solution_module": "DESTUR.SemanticAudit",
+  "theorem_names": [
+    "DESTUR.wfh_ZF",
+    "DESTUR.Construction.ConcreteMahlo.model_from_mahlo",
+    "DESTURAudit.audited_model_from_mahlo",
+    "DESTURAudit.reference_consistent_from_mahlo"
+  ],
   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
 }
