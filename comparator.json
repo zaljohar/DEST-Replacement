@@ -1,0 +1,6 @@
+{
+  "challenge_module": "DESTUR.ConcreteMahlo",
+  "solution_module": "DESTUR.ConcreteMahlo",
+  "theorem_names": ["DESTUR.Construction.ConcreteMahlo.model_from_mahlo"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

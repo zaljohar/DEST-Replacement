@@ -1,0 +1,33 @@
+ℹ [9/831] Replayed DESTUR
+info: DESTUR.lean:21:0: 'DESTUR.uniform_collection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:22:0: 'DESTUR.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:23:0: 'DESTUR.subset_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:24:0: 'DESTUR.wfh_collection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:25:0: 'DESTUR.wfh_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:26:0: 'DESTUR.Construction.construct_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DESTUR.lean:27:0: 'DESTUR.conditional_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/831] Replayed DESTUR.RankBridge
+info: DESTUR/RankBridge.lean:209:0: 'DESTUR.Construction.ReflectingRanks.endpoint_from_reflecting_ranks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [13/831] Replayed DESTUR.MahloBridge
+info: DESTUR/MahloBridge.lean:279:0: 'DESTUR.Construction.MahloHierarchy.endpoint_from_mahlo_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2064/2072] Replayed DESTUR.ConcreteMahlo
+info: DESTUR/ConcreteMahlo.lean:280:0: 'DESTUR.Construction.ConcreteMahlo.model_from_mahlo' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2066/2072] Replayed DESTUR.Reference
+warning: DESTUR/Reference.lean:128:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: DESTUR/Reference.lean:128:11: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DESTUR/Reference.lean:128:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (2072 jobs).

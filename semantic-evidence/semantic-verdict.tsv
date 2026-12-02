@@ -1,0 +1,8 @@
+gate	result	scope	evidence
+S1	PASS	Scoped syntax, capture avoidance, first-language semantics	DESTURReference.eval_rename; DESTURReference.eval_atVar; DESTURAudit.compile_correct; DESTURAudit.first_language
+S2	PASS	Closed axiom fidelity, including Uniform Replacement	DESTURAudit.first_extensionality_correct; DESTURAudit.second_extensionality_correct; DESTURAudit.comprehension_correct; DESTURAudit.uniformity_correct; DESTURAudit.self_test_correct; DESTURAudit.uniformSet_correct; DESTURAudit.naturalInduction_correct; DESTURAudit.replacement_correct; DESTURAudit.satisfies_reference
+S3	PASS	All finite parameter contexts and full-language graphs	DESTURReference.eval_close; DESTURAudit.unary_coverage; DESTURAudit.binary_coverage; DESTURAudit.bindOne_pure
+S4	PASS	Same nonempty model satisfies DEST and Uniform Replacement	DESTUR.Construction.ConcreteMahlo.model_from_mahlo; DESTURAudit.audited_model_from_mahlo
+S5	PASS	First-membership naturals and full-language natural induction	DESTURAudit.nat_correct; DESTURAudit.succ_correct; DESTURAudit.naturalInduction_correct; DESTUR.Construction.ReflectingRanks.standardInd
+S6	PASS	Allowed axioms and frozen independent specification	DESTURAudit.satisfies_reference; DESTURAudit.audited_model_from_mahlo; DESTURAudit.reference_consistent_from_mahlo
+S7	PASS	Syntactic consistency in the frozen calculus from a Mahlo cardinal	DESTURReference.soundness; DESTURReference.consistent_of_model; DESTURAudit.reference_consistent_from_mahlo
